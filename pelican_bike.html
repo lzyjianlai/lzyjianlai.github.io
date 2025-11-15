@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pelican Pedal Parade</title>
+  <style>
+    :root {
+      color-scheme: light;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 16px;
+      background: radial-gradient(circle at top, #f7fbff, #d6ecff 55%, #b1d0f1 100%);
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      color: #0f2a3f;
+    }
+
+    main {
+      width: 100%;
+      max-width: 960px;
+    }
+
+    h1 {
+      margin: 0 0 1.5rem;
+      text-align: center;
+      font-size: clamp(2.25rem, 4vw, 3.5rem);
+      letter-spacing: 0.04em;
+    }
+
+    p.description {
+      margin: 0 auto 2rem;
+      max-width: 560px;
+      text-align: center;
+      font-size: clamp(1rem, 2.2vw, 1.25rem);
+      line-height: 1.6;
+      color: #24425f;
+    }
+
+    .svg-wrapper {
+      width: 100%;
+      margin: 0 auto;
+      border-radius: 24px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.8), rgba(232, 244, 255, 0.8));
+      box-shadow: 0 25px 60px rgba(14, 39, 70, 0.18);
+      padding: clamp(12px, 3vw, 28px);
+    }
+
+    svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    figcaption {
+      margin-top: 1.25rem;
+      text-align: center;
+      font-size: 0.95rem;
+      color: #345b79;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Pelican Pedal Parade</h1>
+    <p class="description">A seaside pelican takes a joyful ride on a breezy afternoon. Enjoy this lightweight, fully responsive SVG animation crafted for modern browsers.</p>
+    <figure class="svg-wrapper">
+      <svg viewBox="0 0 600 400" role="img" aria-labelledby="pelican-title pelican-desc" preserveAspectRatio="xMidYMid meet">
+        <title id="pelican-title">Pelican riding a bicycle</title>
+        <desc id="pelican-desc">Animated illustration of a pelican pedaling a teal bicycle with rotating wheels, flapping wing, and gentle bobbing motion.</desc>
+        <defs>
+          <linearGradient id="skyGradient" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#dff4ff" />
+            <stop offset="70%" stop-color="#f5fbff" />
+            <stop offset="100%" stop-color="#ffffff" />
+          </linearGradient>
+          <linearGradient id="groundGradient" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#9ad0a5" />
+            <stop offset="100%" stop-color="#5f9f6d" />
+          </linearGradient>
+          <linearGradient id="sunGlow" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#ffeab6" stop-opacity="0.9" />
+            <stop offset="100%" stop-color="#ffca6c" stop-opacity="0.6" />
+          </linearGradient>
+        </defs>
+
+        <rect width="600" height="400" fill="url(#skyGradient)" />
+        <circle cx="500" cy="80" r="48" fill="url(#sunGlow)" opacity="0.8" />
+
+        <g id="land">
+          <rect x="-20" y="270" width="640" height="140" fill="url(#groundGradient)" />
+          <path d="M-20 285 Q 120 260 260 285 T 640 280 L 640 320 L -20 320 Z" fill="rgba(82, 151, 96, 0.65)" />
+          <path d="M-20 300 Q 100 320 260 305 T 640 315 L 640 400 L -20 400 Z" fill="rgba(62, 124, 82, 0.55)" />
+        </g>
+
+        <g id="pelican-bike" transform="translate(0 0)">
+          <animateTransform attributeName="transform" type="translate" values="0 0; 0 -6; 0 0; 0 4; 0 0" keyTimes="0;0.25;0.5;0.75;1" dur="4s" repeatCount="indefinite" />
+
+          <g id="bike">
+            <g id="rear-wheel" class="wheel">
+              <circle cx="180" cy="260" r="74" fill="none" stroke="#143f4f" stroke-width="7" stroke-linecap="round" />
+              <circle cx="180" cy="260" r="55" fill="#f7fdff" stroke="#186778" stroke-width="5" />
+              <g stroke="#1e4f63" stroke-width="3" stroke-linecap="round" opacity="0.8">
+                <line x1="180" y1="205" x2="180" y2="315" />
+                <line x1="125" y1="260" x2="235" y2="260" />
+                <line x1="140" y1="220" x2="220" y2="300" />
+                <line x1="140" y1="300" x2="220" y2="220" />
+              </g>
+              <animateTransform attributeName="transform" type="rotate" from="0 180 260" to="360 180 260" dur="4s" repeatCount="indefinite" />
+            </g>
+
+            <g id="front-wheel" class="wheel">
+              <circle cx="420" cy="260" r="74" fill="none" stroke="#143f4f" stroke-width="7" stroke-linecap="round" />
+              <circle cx="420" cy="260" r="55" fill="#f7fdff" stroke="#186778" stroke-width="5" />
+              <g stroke="#1e4f63" stroke-width="3" stroke-linecap="round" opacity="0.8">
+                <line x1="420" y1="205" x2="420" y2="315" />
+                <line x1="365" y1="260" x2="475" y2="260" />
+                <line x1="380" y1="220" x2="460" y2="300" />
+                <line x1="380" y1="300" x2="460" y2="220" />
+              </g>
+              <animateTransform attributeName="transform" type="rotate" from="0 420 260" to="360 420 260" dur="4s" repeatCount="indefinite" />
+            </g>
+
+            <path d="M180 260 L 265 200 L 365 200 L 420 260" fill="none" stroke="#1c5f73" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M180 260 L 300 260 L 420 260" fill="none" stroke="#1a6c7b" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M265 200 L 300 260 L 340 205" fill="none" stroke="#154c5d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+            <line x1="300" y1="260" x2="360" y2="210" stroke="#154c5d" stroke-width="7" stroke-linecap="round" />
+            <line x1="365" y1="200" x2="410" y2="180" stroke="#1c5f73" stroke-width="8" stroke-linecap="round" />
+
+            <rect x="248" y="185" width="70" height="16" rx="8" fill="#20364b" />
+            <rect x="402" y="180" width="32" height="8" rx="4" fill="#20364b" />
+            <rect x="397" y="170" width="12" height="24" rx="6" fill="#1a4b5e" />
+
+            <g id="crankset">
+              <circle cx="300" cy="260" r="14" fill="#103a47" stroke="#0b1f28" stroke-width="4" />
+              <rect x="298" y="200" width="4" height="60" fill="#1e5f71" rx="2" />
+              <rect x="298" y="260" width="4" height="54" fill="#1e5f71" rx="2" />
+              <rect x="286" y="188" width="28" height="10" rx="5" fill="#123243" />
+              <rect x="286" y="322" width="28" height="10" rx="5" fill="#123243" />
+              <animateTransform attributeName="transform" type="rotate" from="0 300 260" to="360 300 260" dur="4s" repeatCount="indefinite" />
+            </g>
+          </g>
+
+          <g id="pelican">
+            <ellipse cx="280" cy="170" rx="68" ry="48" fill="#fdfcf8" stroke="#d0d8e3" stroke-width="3" />
+            <ellipse cx="300" cy="190" rx="40" ry="28" fill="#fdfcf8" opacity="0.8" />
+            <path d="M255 155 Q 240 120 260 110 Q 285 120 295 150" fill="#fdfcf8" stroke="#d0d8e3" stroke-width="3" stroke-linecap="round" />
+            <path d="M305 135 Q 340 120 360 135 Q 330 144 312 148" fill="#f8b64c" stroke="#d9923e" stroke-width="3" stroke-linejoin="round" />
+            <path d="M312 148 Q 336 152 344 160 Q 320 168 300 160" fill="#f7903f" stroke="#d97234" stroke-width="3" stroke-linejoin="round" />
+            <circle cx="296" cy="120" r="26" fill="#fdfcf8" stroke="#d0d8e3" stroke-width="3" />
+            <circle cx="303" cy="118" r="5.5" fill="#17263a" />
+            <circle cx="301" cy="117" r="1.8" fill="#ffffff" opacity="0.9" />
+            <path d="M274 135 Q 262 128 252 140" stroke="#c2ccd6" stroke-width="3" stroke-linecap="round" />
+
+            <g id="wing" transform="translate(225 160)">
+              <g>
+                <path d="M0 40 Q 48 -6 118 4 Q 96 44 40 70 Q 8 58 0 40 Z" fill="#f7f9fb" stroke="#d0d8e3" stroke-width="3" />
+                <path d="M22 44 Q 58 12 100 20" fill="none" stroke="#ccd6e0" stroke-width="3" stroke-linecap="round" />
+                <animateTransform attributeName="transform" type="rotate" values="-6 60 30; 6 60 30; -6 60 30" dur="2.6s" repeatCount="indefinite" />
+              </g>
+            </g>
+
+            <g id="left-leg" transform="translate(268 204)">
+              <g>
+                <path d="M0 0 q -6 34 4 70" fill="none" stroke="#f2a65a" stroke-width="9" stroke-linecap="round" />
+                <path d="M-8 66 q 18 6 24 0" fill="none" stroke="#f2a65a" stroke-width="8" stroke-linecap="round" />
+                <animateTransform attributeName="transform" type="rotate" values="12 0 0; -18 0 0; 12 0 0" dur="4s" repeatCount="indefinite" />
+              </g>
+            </g>
+
+            <g id="right-leg" transform="translate(292 206)">
+              <g>
+                <path d="M0 0 q -4 36 6 72" fill="none" stroke="#f2a65a" stroke-width="9" stroke-linecap="round" />
+                <path d="M-6 68 q 18 6 24 0" fill="none" stroke="#f2a65a" stroke-width="8" stroke-linecap="round" />
+                <animateTransform attributeName="transform" type="rotate" values="-18 0 0; 12 0 0; -18 0 0" dur="4s" repeatCount="indefinite" />
+              </g>
+            </g>
+
+            <path d="M238 180 Q 210 220 240 230 T 266 232" fill="none" stroke="#d0d8e3" stroke-width="4" stroke-linecap="round" />
+            <path d="M330 200 Q 350 210 360 230" fill="none" stroke="#d0d8e3" stroke-width="4" stroke-linecap="round" />
+          </g>
+        </g>
+      </svg>
+      <figcaption>Crafted with pure HTML and SVG &mdash; no external scripts or assets required.</figcaption>
+    </figure>
+  </main>
+</body>
+</html>

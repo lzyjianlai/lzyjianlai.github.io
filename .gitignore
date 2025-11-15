@@ -1,0 +1,9 @@
+# General system files
+.DS_Store
+Thumbs.db
+
+# Dependency directories
+node_modules/
+
+# Logs
+*.log
